@@ -1,0 +1,9 @@
+{
+  "name": "silverpulse-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site SILVER PULSE - syndic de petites copropriétés (Paris)",
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
